@@ -548,7 +548,7 @@ footer {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 32px;
+  gap: 5px;
   transform: translateX(100%);
   transition: transform var(--transition);
 }
@@ -558,8 +558,8 @@ footer {
 }
 
 .mobile-nav a {
-  font-size: 2rem;
-  font-weight: 900;
+  font-size: 1.2rem;
+  font-weight: 500;
   color: var(--white);
   text-decoration: none;
   text-transform: uppercase;
